@@ -1,23 +1,769 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+  <title>2027 자동차보험 전화 가입 기준 및 전기차 특약 총정리</title>
+  <meta name="description" content="자동차보험 전화 가입(TM)의 장단점과 수수료 차이, 2027년 적용 표준약관 및 전기차 화재안심보험, 할인특약 요율과 실전 시뮬레이션을 확인하세요." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="date" content="2026-12-25" data-auto-date="latest" />
+  <meta name="last-modified" content="2026-12-25" data-auto-date="latest" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027 자동차보험 전화 가입 기준 및 전기차 특약 총정리" />
+  <meta property="og:description" content="자동차보험 전화 가입(TM)의 장단점과 수수료 차이, 2027년 적용 표준약관 및 전기차 화재안심보험, 할인특약 요율과 실전 시뮬레이션을 확인하세요." />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="article:modified_time" content="2026-12-25" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #475569;
+      --accent: #0f4c81;
+      --accent-soft: #eff6ff;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(1.5rem, 3vw, 2.05rem);
+      line-height: 1.35;
+      margin: 0 0 10px;
+      color: #0f172a;
+    }
+    .meta-bar {
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .summary-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 6px;
+      margin: 18px 0 24px;
+    }
+    .summary-box strong { color: var(--accent); }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+    }
+    nav.toc h2 {
+      font-size: 1.05rem;
+      margin: 0 0 10px;
+      border: none;
+      padding: 0;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 6px 16px;
+    }
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav.toc a:hover { text-decoration: underline; }
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 1.35rem;
+      color: #0f172a;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin: 28px 0 14px;
+    }
+    h3 {
+      font-size: 1.12rem;
+      color: var(--accent);
+      margin: 22px 0 10px;
+    }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 14px 0 20px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+      font-size: 0.93rem;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 10px 12px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      color: #0f172a;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 600;
+      color: #0f172a;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    dl {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 14px 0 18px;
+    }
+    dt {
+      font-weight: 700;
+      color: #0f172a;
+      margin-top: 10px;
+    }
+    dt:first-child { margin-top: 0; }
+    dd {
+      margin: 4px 0 0 0;
+      color: var(--muted);
+    }
+    .sim-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      background: #ffffff;
+    }
+    .note-box {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 12px 16px;
+      border-radius: 4px;
+      font-size: 0.93rem;
+      margin: 14px 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .container { padding: 16px 14px 36px; }
+      body { font-size: 15px; }
+      th, td { padding: 8px 10px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "name": "2027 자동차보험 전화 가입 기준 및 전기차 특약 총정리",
+        "description": "자동차보험 전화 가입(TM)의 장단점과 수수료 차이, 2027년 적용 표준약관 및 전기차 화재안심보험, 할인특약 요율과 실전 시뮬레이션을 확인하세요.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25"
+      },
+      {
+        "@type": "Article",
+        "@id": "#article",
+        "isPartOf": { "@id": "#webpage" },
+        "mainEntityOfPage": { "@id": "#webpage" },
+        "headline": "2027 자동차보험 전화 가입 기준 및 전기차 특약 총정리",
+        "description": "자동차보험 전화 가입(TM)의 비용 구조, 청약 녹취 및 소비자 권리, 2027년 적용 표준약관, 전기차 전용 특약, 경력인정 및 실전 시뮬레이션을 정리한 안내 문서입니다.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "keywords": [
+          "자동차보험 전화 가입",
+          "자동차보험 TM 채널",
+          "전기차 자동차보험 특약",
+          "전기차 화재안심보험",
+          "가입경력 인정제도",
+          "자동차보험 표준약관"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faqpage",
+        "isPartOf": { "@id": "#webpage" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "자동차보험 전화 가입(TM)은 인터넷 다이렉트(CM)보다 무조건 비싼가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "자동차보험 전화 가입(TM)은 상담원 인건비가 반영되어 보험사 공식 인터넷 다이렉트(CM)보다 통상 소폭 높지만, 대면 설계사 채널보다는 수수료 부담이 낮습니다. 다만 경력인정 서류 등록이나 전기차 전용 특약을 전화 상담으로 정확히 반영하면 오히려 총납입액을 줄일 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전화로 자동차보험에 가입한 뒤 보장이나 약관이 다르면 취소할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "자동차손해배상 보장법상 의무보험(대인배상Ⅰ·대물 2,000만 원)은 단순 변심 청약철회가 제한되지만, 전화 가입(TM) 과정에서 중요사항 설명 누락이나 약관·청약서 미교부가 확인되면 계약 성립일로부터 3개월 이내에 품질보증해지를 통해 납입 보험료를 돌려받을 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "부모님 차를 같이 탔는데 전화 가입할 때 운전경력 인정을 어떻게 신청하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "과거 부모님 자동차보험의 운전자 범위에 포함되었더라도 종피보험자(가입경력인정자)로 지정되어 있어야 경력이 합산되므로, 전화 가입(TM) 상담 시 종피보험자 등록 이력이나 군 운전병 병적증명서, 장기렌터카 계약·납입 증빙 반영을 직접 요청해야 합니다. 가입 후에도 보험회사 콜센터나 보험개발원 조회를 통해 최대 3년까지 소급 정정 및 환급 신청이 가능합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "가족과 부부 공동명의로 전기차를 사면 자동차보험료가 더 싸지나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "공동명의 자동차보험료는 지분 비율(예: 99 대 1)이 아니라 누구를 기명피보험자로 지정하느냐에 따라 결정됩니다. 경력이 긴 가족을 기명피보험자로 두고 실제 운전자를 종피보험자로 등록하면 초기 보험료를 낮출 수 있으나, 추후 단독명의 전환 시 지분 이전 취득세와 사고 시 기명피보험자 할증 위험을 함께 비교해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "오늘 전화로 운전자 범위를 변경하면 당장 오늘부터 운전해도 보상되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "기존 자동차보험 계약 중 운전자 범위나 연령 한정을 변경하는 배서는 원칙적으로 보험회사 승인일(변경기준일) 24시(다음 날 0시)부터 효력이 발생하므로 당일 운전 시 무보험 공백이 생길 수 있습니다. 당일 즉시 운전해야 한다면 가입 보험사가 실시간 임시운전자특약을 지원하는지 확인하거나 운전자가 직접 원데이자동차보험에 가입해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전기차 화재안심보험이 자동 적용된다면 개인 자동차보험 대물 한도는 낮춰도 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "전기자동차 화재안심보험은 최초 등록 후 만 10년 이내 전기차의 주차·충전 중 화재로 인한 제3자 대물 피해를 사고당 최대 150억 원까지 보상하지만, 주행 중 교통사고나 주행 중 화재는 보상 대상에서 제외됩니다. 따라서 개인 자동차보험의 대물배상 한도는 고가 수입차·다중 추돌에 대비해 5억~10억 원 이상으로 유지하는 것이 안전합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전기차 접촉사고로 수리비 100만 원이 나왔을 때 자차 처리와 자비 수리 중 무엇이 유리한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "수리비 100만 원을 자기차량손해로 처리하면 자기부담금 20%(20만 원)를 뺀 80만 원을 보상받지만, 물적사고 할증기준금액(200만 원) 이하라도 사고점수 0.5점과 사고건수요율이 반영되어 향후 3년간 무사고 할인이 유예되거나 보험료가 인상됩니다. 따라서 보험 처리 전 콜센터에 예상 갱신 할증액을 확인하고 3년 누적 할증액과 80만 원을 비교해 자비 처리 또는 갱신 전 환입 여부를 판단해야 합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>2027 자동차보험 전화 가입 기준 및 전기차 특약 총정리</h1>
+      <div class="meta-bar">
+        <span><strong>작성·확인 기준일:</strong> <time datetime="2026-12-25" data-auto-date="latest">2026년 12월 25일</time></span>
+        <span><strong>적용 대상:</strong> 2027년 책임개시 개인용 자동차보험·전기차 특약</span>
+      </div>
+      <div class="summary-box" role="note" aria-label="핵심 요약">
+        <strong>핵심 결론 (BLUF):</strong> 자동차보험 전화 가입(TM)은 인터넷 다이렉트(CM) 대비 상담원 인건비가 반영되어 소폭 높지만 설계사 대면 채널보다는 저렴하며, 통화 녹취를 통해 종피보험자 경력인정·공동명의 분기·전기차 전용 특약을 누락 없이 설계할 수 있습니다. 2027년 계약부터는 개편된 할인·할증등급 적용률, 경상환자 심사 및 파손 소지품(스마트워치)·맞춤형 약관 기준과 함께 주차·충전 중 최대 150억 원을 보상하는 전기자동차 화재안심보험 연계 범위까지 함께 점검해야 합니다.
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="문서 목차">
+      <h2>문서 목차</h2>
+      <ol>
+        <li><a href="#sec-channel">자동차보험 전화 가입(TM) 구조와 채널별 비교</a></li>
+        <li><a href="#sec-rating">연령·운전경력·무사고 등급 및 차량모델등급 산정 원리</a></li>
+        <li><a href="#sec-riders">주요 할인 특약 및 전기차 전용 특약 비교표</a></li>
+        <li><a href="#sec-dispute">실무 분쟁·예외 기준 5가지 (배서 효력·공동명의·대차료)</a></li>
+        <li><a href="#sec-2027">2027년 적용 최신 제도 및 법적 근거</a></li>
+        <li><a href="#sec-sim">초세분화 실전 시뮬레이션 3건</a></li>
+        <li><a href="#sec-faq">자주 묻는 질문 (FAQ)</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec-channel">
+          <h2>1. 자동차보험 전화 가입(TM) 구조와 채널별 비교</h2>
+          <p>자동차보험 전화 가입(TM, 텔레마케팅)은 보험회사 콜센터 상담원과 통화 녹취를 진행하며 담보·특약을 설계하고 계약을 체결하는 비대면 채널입니다. 전화 가입은 인터넷 다이렉트(CM)에 비해 상담 인건비가 포함되지만 대면 설계사 수수료보다는 사업비가 낮으며, 복잡한 운전경력 합산이나 전기차 세부 특약을 구두로 즉시 검증하기에 유리합니다.</p>
+
+          <p>보험개발원과 손해보험업계 공시 집계 기준 2025년 개인용 자동차보험 가입 비중은 인터넷 다이렉트(CM)가 51.4%, 대면 설계사 채널이 31.7%, 전화(TM) 채널이 약 16.9%를 차지했습니다. 2026년 상반기 전체 자동차보험 판매 채널 기준으로는 대면 45.1%, CM 38.3%, TM 15.6%로 나타나며, 보장 내용 자체는 금융감독원 자동차보험 표준약관에 따라 4개 채널 모두 동일합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>자동차보험 가입 채널별(CM·PM·TM·대면) 수수료 구조 및 가입 특징 비교</caption>
+              <thead>
+                <tr>
+                  <th scope="col">비교 항목</th>
+                  <th scope="col">인터넷 다이렉트 (CM)</th>
+                  <th scope="col">플랫폼 경유 (PM)</th>
+                  <th scope="col">전화 가입 (TM)</th>
+                  <th scope="col">설계사 대면</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">설계 주체</th>
+                  <td>계약자 직접 입력·선택</td>
+                  <td>비교 플랫폼 후 CM 연동</td>
+                  <td>보험사 상담원 통화 설계</td>
+                  <td>전속·GA 설계사 대면</td>
+                </tr>
+                <tr>
+                  <th scope="row">사업비·보험료 수준</th>
+                  <td>가장 낮음 (대면 대비 평균 15~20% 수준 저렴)</td>
+                  <td>CM과 동일 또는 플랫폼 수수료 소폭 반영</td>
+                  <td>CM보다 높고 대면보다 낮음 (상담 인건비 반영)</td>
+                  <td>가장 높음 (모집 수수료·점포비 포함)</td>
+                </tr>
+                <tr>
+                  <th scope="row">핵심 입증·기록</th>
+                  <td>전자청약서·웹 로그</td>
+                  <td>플랫폼 비교내역·전자청약서</td>
+                  <td>표준상품설명대본 음성 녹취</td>
+                  <td>자필서명 청약서·해피콜</td>
+                </tr>
+                <tr>
+                  <th scope="row">유리한 가입자 유형</th>
+                  <td>단독명의·단순 특약·기존 조건 그대로 갱신</td>
+                  <td>복수 보험사 일괄 견적 비교 목적</td>
+                  <td>군·장기렌터카·종피보험자 경력 등록, 전기차 특약 설명 필요 시</td>
+                  <td>법인·다수 차량 통합 관리 및 대면 상담 선호 시</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>전화 가입(TM) 청약 절차 및 소비자 보호 권리</h3>
+          <p>자동차보험 전화 가입은 본인인증과 차량·운전자 정보 확인 후, 표준상품설명대본 낭독 녹취와 전자·유선 결제 순으로 완결됩니다. 전화 통화 중 상담원이 설명한 운전자 범위, 연령 한정, 특약 조건이 최종 발급된 보험증권과 다를 경우 음성 녹취록이 결정적 증빙 자료가 됩니다.</p>
+          <ul>
+            <li><strong>약관·청약서 교부 선택권:</strong> 금융감독원의 「보험약관 개선방안」(2026년 12월 발표)에 따라 2027년 1분기부터 청약 단계에서 책자 또는 전자파일 중 수령 방식을 명확히 선택할 수 있으며, 2027년 3분기부터는 가입한 특약만 담은 맞춤형 약관이 순차 적용됩니다.</li>
+            <li><strong>의무보험 청약철회 제한과 품질보증해지:</strong> 자동차손해배상 보장법상 의무가입 대상(대인배상Ⅰ·대물배상 2,000만 원)은 무보험 공백 방지를 위해 단순 변심 청약철회가 제한됩니다. 반면 전화 가입 시 중요사항 설명 누락이나 약관·청약서 미수령이 발생하면 계약 성립일로부터 3개월 이내에 <strong>품질보증해지</strong>를 청구해 납입 보험료를 반환받을 수 있습니다.</li>
+            <li><strong>견적 확정 vs 책임개시 구분:</strong> 전화 상담 중 산출한 예상 보험료는 만기일·차량가액·특약 증빙 확정 전 금액이므로, 결제 완료 후 발급된 보험증권의 책임개시 일시(첫날 24시 또는 즉시 개시)를 반드시 확인해야 합니다.</li>
+          </ul>
+        </section>
+
+        <section id="sec-rating">
+          <h2>2. 연령·운전경력·무사고 등급 및 차량모델등급 산정 원리</h2>
+          <p>자동차보험료는 운전자의 보험가입경력요율(최대 3년 반영), 사고 이력 기반 우량할인·불량할증등급(1Z~29P), 운전자 연령·범위 한정, 그리고 차량 자체의 손상성·수리성을 평가한 보험개발원 차량모델등급(1~26등급)이 곱해져 산출됩니다. 이 네 가지 축 중 하나라도 전화 가입 시 누락되면 정상 기준 대비 수십 퍼센트의 보험료 차이가 발생합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>자동차보험료 핵심 산정 요소별 등급 체계 및 요율 반영 구조 (2027년 기준)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">산정 제도</th>
+                  <th scope="col">구분 및 등급 범위</th>
+                  <th scope="col">기준 요율 및 적용 원리</th>
+                  <th scope="col">전화 가입(TM) 시 필수 확인 사항</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">보험가입경력요율</th>
+                  <td>1년 미만 / 1년~2년 / 2년~3년 / 3년 이상 (최대 3년)</td>
+                  <td>참조순보험요율 기준 최초 가입자(100.0%) 대비 1년 79.7%, 2년 72.7%, 3년 이상 71.1% 수준으로 할증 완화</td>
+                  <td>가족 보험 종피보험자, 군 운전병, 장기렌터카, 해외 보험, 관공서·법인 운전직 경력 합산 신청</td>
+                </tr>
+                <tr>
+                  <th scope="row">할인·할증등급</th>
+                  <td>1Z ~ 29P (총 29개 등급, 최초 가입 11Z 시작)</td>
+                  <td>1년간 무사고 시 1등급 상향(할인), 사고 시 할증점수 1점당 1등급 하락(약 7% 내외 인상) 및 3년 할인 유예·유지</td>
+                  <td>2027.1.1 개편 적용률 반영 여부, 3년 이상 경력단절 장기 무사고자 우대 및 종피보험자 3년 무사고 경력 확인</td>
+                </tr>
+                <tr>
+                  <th scope="row">차량모델등급</th>
+                  <td>1등급(최고 할증) ~ 26등급(최저 할인)</td>
+                  <td>보험개발원 참조요율 기준 1등급 200% ~ 16등급 100% ~ 26등급 50% (자기차량손해 담보 차등 적용)</td>
+                  <td>세부 트림·배터리 용량별 차량기준가액 확인, 실제 등급은 [직접 확인 필요: 보험개발원 차량모델등급 조회]</td>
+                </tr>
+                <tr>
+                  <th scope="row">운전자 범위·연령</th>
+                  <td>1인·부부·가족·지정1인 / 만 21·24·26·30·35·48세 등</td>
+                  <td>운전자 범위를 좁히고 최저 연령 한정을 높일수록 기본 보험료 대폭 절감</td>
+                  <td>주민등록상 실제 운전하는 가장 어린 운전자의 만 나이 기준으로 정확히 설정</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <dl>
+            <dt>종피보험자(가입경력인정자)와 장기렌터카 경력 인정 조건</dt>
+            <dd>기명피보험자 외에 운전자 범위에 포함된 가족 등 최대 2명까지 종피보험자로 등록해야 향후 독립 가입 시 최대 3년의 가입경력을 인정받을 수 있습니다. 장기렌터카(일단위·시간제 제외) 운전경력은 임차인으로 명시된 임대차계약서와 임차료 납입 증빙(계좌이체 내역 등)을 제출하면 경력으로 인정됩니다.</dd>
+            <dt>무사고 등급 알파벳(Z·F·P)의 의미</dt>
+            <dd>등급 표기의 Z(Zero)는 기본 등급, F(Five)는 0.5점 소액 사고 등이 반영된 중간 단계, P(Protection)는 18년 이상 장기 무사고 보호등급을 뜻합니다. P등급은 사고점수 1점 이하 사고 발생 시 등급 할증이 면제되고 2점 이상 시 최초 1점을 차감해 적용하는 보호 기능이 있습니다.</dd>
+          </dl>
+        </section>
+
+        <section id="sec-riders">
+          <h2>3. 주요 할인 특약 및 전기차 전용 특약 비교표</h2>
+          <p>자동차보험의 할인 특약과 전기차 전용 특약은 기본 담보에 자동 포함되지 않으므로 전화 가입(TM)이나 온라인 청약 단계에서 가입자가 요건을 충족해 직접 선택해야 합니다. 특히 전기차는 고전압 구동용 배터리 가격과 충전 중 위험, 긴급 견인 필요성 때문에 일반 내연기관 차량과 다른 전용 특약을 반드시 대조해야 합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>주요 할인 특약 및 전기차 전용 특약 적용 요건·할인율·보장 범위표 (2026~2027년 주요 손해보험사 공시 참고)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">특약 구분</th>
+                  <th scope="col">주요 적용 요건</th>
+                  <th scope="col">할인율 범위 또는 보장 한도</th>
+                  <th scope="col">실무 유의사항</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">마일리지 (주행거리)</th>
+                  <td>연간 주행거리 약정 구간 충족 (계기판·OBD 사진 등록)</td>
+                  <td>연 5,000km 이하 약 23~28% 수준, 연 1,000km 이하 최대 약 40~47%대 (선·후할인형 상이)</td>
+                  <td>전기차도 동일하게 가입 가능하며, 만기 시 주행거리 미제출 시 정산 불가</td>
+                </tr>
+                <tr>
+                  <th scope="row">UBI 안전운전점수</th>
+                  <td>TMAP·카카오내비·네이버지도(최근 6개월 500km 이상) 또는 커넥티드 점수(70~81점 이상)</td>
+                  <td>약 0.2% ~ 25.4% 범위 할인 (보험사·점수 구간·개시일별 상이)</td>
+                  <td>단독 명의·부부 한정 등 운전자 범위 조건과 내비 앱·커넥티드 중복 불가 여부 확인</td>
+                </tr>
+                <tr>
+                  <th scope="row">첨단안전장치 (ADAS)</th>
+                  <td>전방충돌방지장치(AEB), 차선이탈경고장치(LDWS) 등 출고 장착</td>
+                  <td>전담보 평균 약 1.4% ~ 7.0% 내외 (장치 조합별 상이)</td>
+                  <td>전기차 기본 탑재 품목이라도 자동 반영 누락 시 사진 증빙 필요 여부 확인</td>
+                </tr>
+                <tr>
+                  <th scope="row">자녀·대중교통 할인</th>
+                  <td>태아 또는 만 11세 이하 자녀 / 직전 2개월 대중교통 50건 이상</td>
+                  <td>자녀 약 1.6% ~ 20.1%, 대중교통 약 4% ~ 8% 범위</td>
+                  <td>가족관계증명서·임신확인서 또는 K-PASS·페이 연동 내역 제출 필수</td>
+                </tr>
+                <tr>
+                  <th scope="row">배터리 신품가액(신가) 보상</th>
+                  <td>사고로 구동용 고전압 배터리 파손·교체 시 (통상 연식 10년 이하 등)</td>
+                  <td>사용연수 감가상각 없이 새 부품 가액 기준 보상 (차량가액 한도 내)</td>
+                  <td>단순 노후·배터리 성능 저하로 인한 교체는 보상 제외, 자차 담보 가입 전제</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기차 충전 중 위험</th>
+                  <td>충전 커넥터 연결·충전 중 감전, 화재, 폭발 사고 발생</td>
+                  <td>탑승자 상해(자손/자상) 및 차량·배터리 손해(자차) 보상</td>
+                  <td>기본 약관 포함 상품과 별도 특약 선택 상품이 혼재하므로 가입 전 포함 여부 확인</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기차 긴급출동 견인 확대</th>
+                  <td>고전압 배터리 방전 또는 고장·사고로 자력 운행 불가</td>
+                  <td>기본 10~50km 대비 100~150km 무상 견인 또는 현장 긴급충전</td>
+                  <td>제조사 직영 정비센터·충전소 이송 거리 및 연간 이용 횟수(예: 연 6회) 제한 확인</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기차 초과수리비용 지원</th>
+                  <td>사고 수리비가 보험증권상 차량가액을 초과하나 수리 운행 희망</td>
+                  <td>차량가액의 120% ~ 130% 한도 내 수리비 추가 지원 (상품별 상이)</td>
+                  <td>전손 처리와 수리 진행 간 경계 구간에서 자기부담금 및 할증 구조 비교 필요</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note-box"><strong>주의:</strong> 위 특약의 정확한 할인율과 가입 가능 연식·점수 기준은 보험회사, 보험시작일, 담보 구성에 따라 달라지므로 최종 청약 전 가입 예정 보험사 공시 또는 전화 상담원의 표준상품설명을 통해 확인해야 합니다.</p>
+        </section>
+
+        <section id="sec-dispute">
+          <h2>4. 실무 분쟁·예외 기준 5가지 (배서 효력·공동명의·대차료)</h2>
+          <p>자동차보험 가입과 갱신에서 소비자가 가장 많이 손해를 보거나 보험사와 다투는 영역은 단순 가격 비교가 아니라 세부 트림 기준가액, 공동명의 경력 등록 누락, 자차 자기부담금 한도, 전기차 대차료 기준, 그리고 중도 변경(배서) 효력 시점입니다. 전화 가입(TM) 상담 시 아래 다섯 가지 분기점을 체크리스트로 확인하면 보장 공백과 불필요한 비용을 막을 수 있습니다.</p>
+
+          <dl>
+            <dt>① 세부 트림 및 차량기준가액 차이</dt>
+            <dd>같은 전기차 모델이라도 스탠다드와 롱레인지, 후륜(2WD)과 사륜(AWD), 휠·옵션 패키지에 따라 보험개발원 차량기준가액표상 가액과 자차 보험료가 달라집니다. 부속품(충전 케이블·고정형 튜닝 등)을 추가했다면 차량가액 합산 고지 여부를 확인해야 전손·파손 시 과소보상을 피할 수 있습니다.</dd>
+
+            <dt>② 단독 명의 vs 공동 명의 경력 인정 및 취득세 분기점</dt>
+            <dd>부모와 자녀가 99 대 1로 차량을 공동명의 등록하더라도 보험료는 지분 비율이 아니라 기명피보험자가 누구인지에 따라 결정됩니다. 경력이 긴 부모를 기명피보험자로 두고 자녀를 운전자 범위 및 종피보험자로 별도 지정해야 최대 3년의 경력이 쌓이며, 3년 뒤 단독명의로 전환할 때는 넘겨받는 지분만큼 취득세가 다시 부과되고 공동명의 기간 중 사고 시 부모님 할인·할증등급까지 하락한다는 점을 감안해야 합니다.</dd>
+
+            <dt>③ 자차 자기부담금 20% 및 최저·최고 한도 구조</dt>
+            <dd>자기차량손해(자차) 사고 시 가입자는 손해액의 20%를 자기부담금으로 내되, 물적사고 할증기준금액(200만 원 선택 시 통상 최저 20만 원~최고 50만 원) 범위가 적용됩니다. 수리비가 100만 원 이하의 소액일 때는 자기부담금 20만 원을 차감한 뒤에도 사고점수(0.5점)와 사고건수요율이 3년간 반영되므로, 자비 수리 또는 갱신 전 보험금 환입 제도와 비교해 결정해야 합니다.</dd>
+
+            <dt>④ 수입·고출력 전기차 수리 시 렌트(대차료) 및 할증 분기점</dt>
+            <dd>자동차보험 표준약관상 사고 대차료는 피해차량과 동급(배기량·연식 유사) 대여자동차 중 최저요금을 기준으로 지급되며, 배기량이 없는 전기차는 모터 출력 기준(예: 220kW 이상 중대형·390kW 이상 초대형 3,500cc급 수준)으로 산정합니다. 다만 2026년 8월 대법원이 표준약관의 최저요금 일률 적용 대신 피해차량과 객관적 사용가치가 동일한 차량 기준으로 산정해야 한다는 취지로 판단하는 등 실무 분쟁 여지가 있으므로, 고출력·수입 전기차 사고 시 상대 보험사와 사전 대차 기준 확인이 필수입니다.</dd>
+
+            <dt>⑤ 중도 변경(배서) 효력 시점: 당일 24시 vs 실시간</dt>
+            <dd>판매업자 등으로부터 차량을 인도받은 날로부터 10일 이내에 처음으로 가입하는 차량이나 의무보험(대인배상Ⅰ)은 보험료 납입 시점부터 보장이 개시될 수 있습니다. 그러나 이미 유지 중인 계약에서 운전자 범위(1인 → 가족·누구나)나 연령 한정을 중도 변경(배서)하거나 일반 단기운전자확대특약을 추가하면 원칙적으로 <strong>승인일(변경기준일) 24시(다음 날 0시)</strong>부터 효력이 발생하므로, 당일 즉시 운전이 필요하면 실시간 임시운전자특약 지원 여부 확인 또는 원데이자동차보험 별도 가입이 필요합니다.</dd>
+          </dl>
+        </section>
+
+        <section id="sec-2027">
+          <h2>5. 2027년 적용 최신 제도 및 법적 근거</h2>
+          <p>2027년 책임개시 자동차보험 계약에는 자동차손해배상 보장법의 의무보험 규정과 함께 2026년 하반기부터 시행·확정된 금융감독원 자동차보험 표준약관 개정 사항 및 기후에너지환경부의 전기자동차 화재안심보험 제도가 함께 작동합니다. 특히 전기차 차주라면 정책성 보험과 개인 자동차보험의 보장 경계를 정확히 구분해야 합니다.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>2027년 적용 자동차보험·전기차 관련 주요 법령 및 공적 제도 요약</caption>
+              <thead>
+                <tr>
+                  <th scope="col">법령·제도명</th>
+                  <th scope="col">주관·운영 기관</th>
+                  <th scope="col">핵심 내용 및 수치 기준</th>
+                  <th scope="col">가입자 실무 영향</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">자동차손해배상 보장법 (제5조·제46조)</th>
+                  <td>국토교통부</td>
+                  <td>대인배상Ⅰ(사망·후유장해 1억 5,000만 원, 부상 3,000만 원) 및 대물 2,000만 원 의무 가입. 미가입 시 비사업용 승용차 과태료 최대 90만 원, 무보험 운행 적발 시 1년 이하 징역 또는 1,000만 원 이하 벌금</td>
+                  <td>만기일 24시 이전 갱신 결제 완료 필수, 전화 가입 시 의무보험 공백 발생 금지</td>
+                </tr>
+                <tr>
+                  <th scope="row">자동차보험 표준약관 및 약관 개선방안</th>
+                  <td>금융위원회·금융감독원</td>
+                  <td>경상환자 8주 초과 치료 심사(2026.9.10 개정), 파손 스마트워치 소지품 보상 포함 및 대물 견인비 범위(인근 정비공장) 명확화(2027.2분기), 맞춤형 약관·용어사전 순차 도입(2027.1~3분기)</td>
+                  <td>가입 특약만 수록된 얇은 맞춤형 약관을 전자파일 또는 책자로 선택 수령 가능</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기자동차 화재안심보험</th>
+                  <td>기후에너지환경부·제작·수입사 (DB손보·현대해상·삼성화재 운영)</td>
+                  <td>2026.7.1 시행. 참여 제작·수입사 판매 후 최초 등록 만 10년 이내 전기차의 주차·충전 중 화재로 인한 제3자 대물 피해 사고당 최대 150억 원(연간 450억 원) 선제 보상, 차주 부담 0원 자동 적용</td>
+                  <td>원인 미상 화재도 우선 보상되나 주행 중 사고·화재 및 내 차 손해는 제외되므로 개인 대물·자차 유지 필수</td>
+                </tr>
+                <tr>
+                  <th scope="row">할인·할증등급 적용률 및 차량모델등급 제도</th>
+                  <td>금융감독원·보험개발원</td>
+                  <td>2027.1.1 개편 할인·할증등급별 적용률 반영 및 분기·연간 차량모델등급(1~26등급) 손해율 조정</td>
+                  <td>무사고 등급 유지 시 등급별 요율 변동분 및 차종별 자차 요율 조정 확인 필요</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-sim">
+          <h2>6. 초세분화 실전 시뮬레이션 3건 (변경 전 vs 변경 후)</h2>
+          <p>아래 시뮬레이션 3건은 특정 보험사의 임의 금액을 창작하지 않고, 금융감독원·보험개발원의 공식 참조순보험요율 지수(기준치 100.0)와 법정 자기부담금·물적사고 할증기준금액 산식을 적용해 조건 변경 전후의 구조적 차이를 검증한 실전 모델입니다.</p>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 1: 첫차 기준 — 가입경력 인정 등록 전 vs 종피보험자 3년 무사고 경력 인정 후</h3>
+            <p><strong>전제 조건:</strong> 만 28세 직장인이 국산 준중형 전기차를 생애 첫 본인 명의로 구매해 전화 가입(TM)을 진행하는 경우(차량모델등급은 <code>[직접 확인 필요: 보험개발원 차량모델등급 조회]</code>, 대인Ⅱ 무한·대물 10억 원·자차 가입 동일 조건, 변경 전 기준 보험료 지수 = 100.0).</p>
+            <div class="table-wrap">
+              <table>
+                <caption>첫차 가입자의 운전경력 인정 등록 전·후 요율 및 할인 구조 비교</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">구분 항목</th>
+                    <th scope="col">변경 전 (경력 미등록)</th>
+                    <th scope="col">변경 후 (부모 차량 종피보험자 3년 무사고 인정)</th>
+                    <th scope="col">변화 결과</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">보험가입경력요율 (참조요율 기준)</th>
+                    <td>최초 가입자 100.0% (경력 0년 할증 구간)</td>
+                    <td>3년 이상 경력 71.1% 적용</td>
+                    <td>경력요율 28.9%p 인하</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">할인·할증등급 및 무사고 경력</th>
+                    <td>최초 11Z등급 시작</td>
+                    <td>최근 3년 전체 피보험자 무사고 시 우량등급 상향 반영 (최대 3등급 수준 우대)</td>
+                    <td>등급 요율 추가 절감 (개별 등급 적용률 별도 확인)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">종합 예상 보험료 지수</th>
+                    <td>기준 지수 100.0</td>
+                    <td>약 54.0 ~ 71.1 수준 (금융감독원 청년층 사례 기준 최대 약 46% 내외 절감 가능 구조)</td>
+                    <td>TM 상담 시 종피보험자·군 운전병 경력 확인만으로 대규모 절감</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 2: 대물배상 2억 원 vs 10억 원 설정 및 고가 수입차·다중 추돌·화재 배상 비교</h3>
+            <p><strong>전제 조건:</strong> 동일 전기차 운전자(개인용, 1인 한정, 자차 가입)가 전화 가입(TM) 설계 중 대물배상 한도만 2억 원과 10억 원으로 비교하는 경우(기본 보험료 지수 = 100.0, 정확한 원 단위 한도별 차액은 <code>[직접 확인 필요: 가입 예정 보험사 TM·다이렉트 견적 비교]</code>).</p>
+            <div class="table-wrap">
+              <table>
+                <caption>대물배상 2억 원 vs 10억 원 선택 시 비용 구조 및 대형 사고 배상 한도 비교</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">구분 항목</th>
+                    <th scope="col">대물배상 2억 원 설정</th>
+                    <th scope="col">대물배상 10억 원 설정</th>
+                    <th scope="col">실무 분기점 결과</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">연간 보험료 수준</th>
+                    <td>기준 지수 100.0</td>
+                    <td>기준 지수 대비 극소폭 상승 (통상 연간 소액 추가 부담으로 한도 5배 확대)</td>
+                    <td>보험료 상승폭 대비 리스크 방어 효율 매우 높음</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">주행 중 고가 수입차·다중 추돌 (손해액 4억 원 가정)</th>
+                    <td>보험금 2억 원 지급 후 초과분 2억 원 운전자 개인 배상 책임</td>
+                    <td>손해액 4억 원 전액 대물배상 한도 내 처리</td>
+                    <td>2억 원 한도 시 개인 자산 압류·구상 리스크 발생</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">주차·충전 중 전기차 화재 vs 주행 중 사고 화재</th>
+                    <td>주차·충전 중(10년 이내 대상 차량)은 2억 원 소진 후 화재안심보험 최대 150억 원 연계 가능 / 주행 중 화재는 2억 원 초과분 본인 부담</td>
+                    <td>주차·충전 중 화재안심보험 연계 및 주행 중 사고 화재 시에도 10억 원까지 개인 보험으로 1차 방어</td>
+                    <td>주행 중 사고·화재 공백 차단을 위해 10억 원 이상 권장</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 3: 할인 특약 조합 전/후 비교 및 자차 자기부담금(20%)·물적할증기준(200만 원) 분기점</h3>
+            <p><strong>전제 조건:</strong> 연간 주행거리 5,000km 이하, TMAP·커넥티드 안전운전점수 81점 이상, 전방충돌방지·차선이탈경고장치 장착 전기차 운전자. 자차 담보는 물적사고 할증기준금액 200만 원, 자기부담금 20%(최저 20만 원 ~ 최고 50만 원) 선택 기준.</p>
+            <div class="table-wrap">
+              <table>
+                <caption>할인 특약 적용 전/후 체감 할인율 조합 구조 비교</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">특약 적용 단계</th>
+                    <th scope="col">특약 미적용 (기본)</th>
+                    <th scope="col">마일리지 + 안전운전(UBI) + 첨단안전장치 중첩 적용</th>
+                    <th scope="col">적용 원리 및 결과</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">개별 특약 할인 범위</th>
+                    <td>0%</td>
+                    <td>마일리지(연 5천km 이하 약 23~28%) + UBI(0.2~25.4% 범위) + 첨단안전장치(1.4~7.0% 내외)</td>
+                    <td>선할인(UBI·ADAS) 적용 후 잔여 보험료에 마일리지 후할인(또는 월정산) 반영</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">체감 총요율 지수 (곱연산 예시)</th>
+                    <td>기준 지수 100.0</td>
+                    <td>약 52.0 ~ 73.0 수준 (각 사 특약별 할인율·중복 허용 범위에 따라 변동)</td>
+                    <td>특약은 단순 합산이 아닌 곱연산 구조이므로 누락 특약 등록이 핵심</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <caption>자차 수리비 구간별 자기부담금(20%) 및 물적사고 할증기준(200만 원) 분기점</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">자차 수리비 발생액 (100% 과실 가정)</th>
+                    <th scope="col">자기부담금 (20%, 최저 20만~최고 50만)</th>
+                    <th scope="col">보험사 지급 보험금</th>
+                    <th scope="col">할증점수 및 갱신 영향</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">50만 원 발생 시</th>
+                    <td>20만 원 (산출액 10만 원이나 최저 한도 적용)</td>
+                    <td>30만 원</td>
+                    <td>물적할증기준(200만 원) 이하로 등급 하락(1점)은 없으나 사고점수 0.5점 및 사고건수요율 반영으로 3년 무사고 할인 유예·상실 → 자비 수리 유리 가능성 높음</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">100만 원 발생 시</th>
+                    <td>20만 원 (100만 원 × 20%)</td>
+                    <td>80만 원</td>
+                    <td>지급액 80만 원 vs 향후 3년간 무사고 할인 상실·사고건수 할증 누적액 비교 후 보험 처리 또는 갱신 전 환입 결정</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">300만 원 발생 시</th>
+                    <td>50만 원 (산출액 60만 원이나 최고 한도 적용)</td>
+                    <td>250만 원</td>
+                    <td>지급 보험금(250만 원)이 물적할증기준 200만 원 초과 → 할증점수 1점 부과(1등급 하락) 및 3년간 할증 상태 유지 (보험 처리 유리)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec-faq">
+          <h2>7. 자주 묻는 질문 (FAQ)</h2>
+
+          <div class="faq-item">
+            <h3>자동차보험 전화 가입(TM)은 인터넷 다이렉트(CM)보다 무조건 비싼가요?</h3>
+            <p>자동차보험 전화 가입(TM)은 상담원 인건비가 반영되어 보험사 공식 인터넷 다이렉트(CM)보다 통상 소폭 높지만, 대면 설계사 채널보다는 수수료 부담이 낮습니다. 다만 경력인정 서류 등록이나 전기차 전용 특약을 전화 상담으로 정확히 반영하면 오히려 총납입액을 줄일 수 있습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>전화로 자동차보험에 가입한 뒤 보장이나 약관이 다르면 취소할 수 있나요?</h3>
+            <p>자동차손해배상 보장법상 의무보험(대인배상Ⅰ·대물 2,000만 원)은 단순 변심 청약철회가 제한되지만, 전화 가입(TM) 과정에서 중요사항 설명 누락이나 약관·청약서 미교부가 확인되면 계약 성립일로부터 3개월 이내에 <strong>품질보증해지</strong>를 통해 납입 보험료를 돌려받을 수 있습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>부모님 차를 같이 탔는데 전화 가입할 때 운전경력 인정을 어떻게 신청하나요?</h3>
+            <p>과거 부모님 자동차보험의 운전자 범위에 포함되었더라도 종피보험자(가입경력인정자)로 지정되어 있어야 경력이 합산되므로, 전화 가입(TM) 상담 시 종피보험자 등록 이력이나 군 운전병 병적증명서, 장기렌터카 계약·납입 증빙 반영을 직접 요청해야 합니다. 가입 후에도 보험회사 콜센터나 보험개발원 조회를 통해 최대 3년까지 소급 정정 및 환급 신청이 가능합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>가족과 부부 공동명의로 전기차를 사면 자동차보험료가 더 싸지나요?</h3>
+            <p>공동명의 자동차보험료는 지분 비율(예: 99 대 1)이 아니라 누구를 기명피보험자로 지정하느냐에 따라 결정됩니다. 경력이 긴 가족을 기명피보험자로 두고 실제 운전자를 종피보험자로 등록하면 초기 보험료를 낮출 수 있으나, 추후 단독명의 전환 시 지분 이전 취득세와 사고 시 기명피보험자 할증 위험을 함께 비교해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>오늘 전화로 운전자 범위를 변경하면 당장 오늘부터 운전해도 보상되나요?</h3>
+            <p>기존 자동차보험 계약 중 운전자 범위나 연령 한정을 변경하는 배서는 원칙적으로 보험회사 승인일(변경기준일) <strong>24시(다음 날 0시)</strong>부터 효력이 발생하므로 당일 운전 시 무보험 공백이 생길 수 있습니다. 당일 즉시 운전해야 한다면 가입 보험사가 실시간 임시운전자특약을 지원하는지 확인하거나 운전자가 직접 원데이자동차보험에 가입해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>전기차 화재안심보험이 자동 적용된다면 개인 자동차보험 대물 한도는 낮춰도 되나요?</h3>
+            <p>전기자동차 화재안심보험은 최초 등록 후 만 10년 이내 전기차의 주차·충전 중 화재로 인한 제3자 대물 피해를 사고당 최대 150억 원까지 보상하지만, 주행 중 교통사고나 주행 중 화재는 보상 대상에서 제외됩니다. 따라서 개인 자동차보험의 대물배상 한도는 고가 수입차·다중 추돌에 대비해 5억~10억 원 이상으로 유지하는 것이 안전합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>전기차 접촉사고로 수리비 100만 원이 나왔을 때 자차 처리와 자비 수리 중 무엇이 유리한가요?</h3>
+            <p>수리비 100만 원을 자기차량손해로 처리하면 자기부담금 20%(20만 원)를 뺀 80만 원을 보상받지만, 물적사고 할증기준금액(200만 원) 이하라도 사고점수 0.5점과 사고건수요율이 반영되어 향후 3년간 무사고 할인이 유예되거나 보험료가 인상됩니다. 따라서 보험 처리 전 콜센터에 예상 갱신 할증액을 확인하고 3년 누적 할증액과 80만 원을 비교해 자비 처리 또는 갱신 전 환입 여부를 판단해야 합니다.</p>
+          </div>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer>
+      <p><strong>정보 안내 및 면책 고지:</strong> 본 문서는 자동차보험 전화 가입 절차와 2027년 적용 관련 제도, 전기차 전용 특약 구조를 이해하기 쉽도록 정리한 일반 정보성 안내 자료이며, 특정 보험회사의 모집·청약 대리나 개별 법률·세무 자문을 제공하지 않습니다.</p>
+      <p><strong>공식 참고 출처:</strong> 국토교통부 「자동차손해배상 보장법」, 금융위원회·금융감독원 「자동차보험 표준약관」 및 「보험약관 개선방안」, 기후에너지환경부 「전기자동차 화재안심보험」 안내, 보험개발원 「자동차보험 참조순보험요율서」·「차량기준가액표」·「차량모델등급 제도」, 손해보험협회 공시 자료.</p>
+      <p><strong>최종 확인 기준일:</strong> <time datetime="2026-12-25" data-auto-date="latest">2026년 12월 25일</time></p>
+    </footer>
+  </div>
+</body>
 </html>
